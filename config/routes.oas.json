@@ -10,7 +10,7 @@
         "pathMode": "open-api"
       },
       "post": {
-        "summary": "AI Gateway",
+        "summary": "AI Gateway -1",
         "description": "",
         "x-zuplo-route": {
           "corsPolicy": "none",
@@ -25,7 +25,7 @@
             "inbound": []
           }
         },
-        "operationId": "ai-gateway-8c39b1b6",
+        "operationId": "ai-gateway-1-8c39b1b6",
         "additionalOperationContext": {
           "oasFilePath": "/config/routes.oas.json",
           "method": "post",
